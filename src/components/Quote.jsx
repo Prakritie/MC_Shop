@@ -74,7 +74,7 @@ const Quote = ({ isOpen, onClose }) => {
       console.error("Backend error:", error.response?.data);
       alert(
         error.response?.data?.message ||
-        "Server error. Please try again later."
+          "Server error. Please try again later."
       );
     } finally {
       setLoading(false);
@@ -116,8 +116,8 @@ const Quote = ({ isOpen, onClose }) => {
                 value={formData.name}
                 required
                 onChange={handleChange}
-                className="border p-2 sm:p-3 rounded w-full text-gray-500"
                 placeholder="Enter your name"
+                className="border p-2 sm:p-3 rounded w-full text-gray-500 placeholder-gray-500"
               />
             </div>
 
@@ -131,8 +131,8 @@ const Quote = ({ isOpen, onClose }) => {
                 value={formData.email}
                 required
                 onChange={handleChange}
-                className="border p-2 sm:p-3 rounded w-full text-gray-500"
                 placeholder="Enter your email"
+                className="border p-2 sm:p-3 rounded w-full text-gray-500 placeholder-gray-500"
               />
             </div>
 
@@ -146,8 +146,8 @@ const Quote = ({ isOpen, onClose }) => {
                 value={formData.phone}
                 required
                 onChange={handleChange}
-                className="border p-2 sm:p-3 rounded w-full text-gray-500"
                 placeholder="Enter your phone number"
+                className="border p-2 sm:p-3 rounded w-full text-gray-500 placeholder-gray-500"
               />
             </div>
 
@@ -160,11 +160,13 @@ const Quote = ({ isOpen, onClose }) => {
                 value={formData.serviceId}
                 required
                 onChange={handleChange}
-                className="border p-2 sm:p-3 rounded w-full text-gray-500"
                 disabled={servicesLoading}
+                className="border p-2 sm:p-3 rounded w-full text-gray-500 placeholder-gray-500"
               >
                 <option value="" disabled>
-                  {servicesLoading ? "Loading services..." : "Select your service"}
+                  {servicesLoading
+                    ? "Loading services..."
+                    : "Select your service"}
                 </option>
                 {services.map((service) => (
                   <option key={service._id} value={service._id} className="text-black">
@@ -181,15 +183,15 @@ const Quote = ({ isOpen, onClose }) => {
                 name="quantity"
                 value={formData.quantity}
                 onChange={handleChange}
-                className="border p-2 sm:p-3 rounded w-full text-gray-500"
                 placeholder="Enter quantity"
+                className="border p-2 sm:p-3 rounded w-full text-gray-500 placeholder-gray-500"
               />
             </div>
 
             <div className="flex flex-col gap-1">
               <label className="text-sm font-medium">Upload Design</label>
               <label className="border p-2 sm:p-3 rounded w-full cursor-pointer flex items-center text-gray-500">
-                {file ? file.name : "Upload your design pdf/tif/jgp/png"}
+                {file ? file.name : "Upload your design pdf/tif/jpg/png"}
                 <input
                   type="file"
                   accept=".pdf,.jpg,.jpeg,.png,.tif,.tiff,.bmp,.webp"
@@ -206,8 +208,8 @@ const Quote = ({ isOpen, onClose }) => {
                 value={formData.message}
                 onChange={handleChange}
                 rows="4"
-                className="border p-2 sm:p-3 rounded w-full text-gray-500"
                 placeholder="Enter message"
+                className="border p-2 sm:p-3 rounded w-full text-gray-500 placeholder-gray-500"
               />
             </div>
 

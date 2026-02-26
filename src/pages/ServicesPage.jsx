@@ -25,6 +25,7 @@ const ServicesPage = () => {
       setError(null);
 
       const res = await axiosInstance.get("/api/getAllServices");
+
       setServices(res.data?.data || []);
     } catch (err) {
       console.error(err);
@@ -108,7 +109,7 @@ const ServicesPage = () => {
                       {service.title}
                     </h3>
 
-                    <p className="text-gray-600 mb-6">
+                    <p className="text-gray-600 mb-6 text-justify">
                       {service.description}
                     </p>
 
@@ -136,10 +137,11 @@ const ServicesPage = () => {
                 <button
                   key={i}
                   onClick={() => handlePageChange(i + 1)}
-                  className={`px-4 py-2 rounded-lg transition cursor-pointer ${currentPage === i + 1
+                  className={`px-4 py-2 rounded-lg transition cursor-pointer ${
+                    currentPage === i + 1
                       ? "bg-blue-600 text-white"
                       : "bg-gray-200 text-gray-700 hover:bg-gray-300"
-                    }`}
+                  }`}
                 >
                   {i + 1}
                 </button>

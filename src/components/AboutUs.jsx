@@ -32,7 +32,7 @@ export default function AboutUs({ showButton = true }) {
             Experience The Power Of Digital Printing
           </h1>
 
-          <p className="text-gray-600 text-sm leading-relaxed mb-6 sm:mb-8">
+          <p className="text-gray-600 text-sm leading-relaxed mb-6 sm:mb-8 text-justify">
             We specialize in architectural and structural drawing printing along
             with large-format prints for a variety of technical needs. In addition
             to technical printing, we offer high-quality custom products including
