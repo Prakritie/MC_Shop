@@ -4,11 +4,13 @@ const AboutWelcome = () => {
   return (
     <section className="relative bg-white min-h-[80vh] py-16 sm:py-20 md:py-24 px-6 md:px-16 overflow-hidden">
 
+      {/*
       <span className="hidden sm:block absolute -top-6 left-40 w-4 h-4 border-2 border-green-500 rotate-45"></span>
       <span className="absolute top-20 sm:top-32 -left-3 sm:-left-6 w-3 sm:w-5 h-3 sm:h-5 border-2 border-orange-400 rounded-full opacity-60 sm:opacity-100"></span>
       <span className="absolute top-14 sm:top-20 right-6 sm:right-10 w-4 sm:w-6 h-4 sm:h-6 border-2 border-indigo-500 rotate-12 opacity-60 sm:opacity-100"></span>
       <span className="absolute bottom-20 sm:bottom-24 right-10 sm:right-20 w-5 sm:w-8 h-5 sm:h-8 border-2 border-green-400 rounded-full opacity-60 sm:opacity-100"></span>
       <span className="hidden sm:block absolute bottom-10 left-1/3 w-5 h-5 border-2 border-purple-500 rotate-45"></span>
+      */}
 
       <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 md:gap-6 items-start">
 
@@ -45,8 +47,10 @@ const AboutWelcome = () => {
             className="w-full max-w-xs sm:max-w-sm md:max-w-md rounded-lg shadow-lg"
           />
 
+          {/*
           <span className="hidden sm:block absolute -top-6 -right-6 w-4 h-4 border-2 border-orange-400 rotate-45"></span>
           <span className="absolute bottom-6 sm:bottom-10 -left-3 sm:-left-5 w-3 h-3 border-2 border-indigo-500 rounded-full opacity-60 sm:opacity-100"></span>
+          */}
         </div>
       </div>
     </section>

@@ -5,6 +5,7 @@ export default function AboutUs({ showButton = true }) {
   return (
     <section className="relative bg-white overflow-hidden min-h-[85vh]">
 
+      {/*
       <span className="absolute top-6 sm:top-10 left-6 sm:left-10 w-6 sm:w-10 h-6 sm:h-10 border-2 border-green-500 rounded-full opacity-60 sm:opacity-100"></span>
 
       <span className="hidden sm:block absolute top-1/2 right-1/2 w-6 h-6 border-2 border-green-500 rotate-45"></span>
@@ -12,6 +13,7 @@ export default function AboutUs({ showButton = true }) {
       <span className="absolute top-8 sm:top-12 right-10 sm:right-20 w-4 sm:w-6 h-4 sm:h-6 border-2 border-indigo-500 rounded-full opacity-60 sm:opacity-100"></span>
 
       <span className="absolute bottom-12 sm:bottom-16 right-12 sm:right-24 w-5 sm:w-8 h-5 sm:h-8 border-2 border-indigo-500 rotate-45 opacity-60 sm:opacity-100"></span>
+      */}
 
       <div className="max-w-7xl mx-auto px-6 py-20 sm:py-24 lg:py-28 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center h-full">
 

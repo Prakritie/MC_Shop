@@ -9,7 +9,7 @@ const Hero = ({ variant = "home", title, description }) => {
         <div className="absolute inset-0 md:hidden bg-[url('/images/cad-drawing.jpg')] bg-cover bg-center" />
         <div className="absolute inset-0 md:hidden bg-black/40" />
 
-        <div className="relative max-w-7xl mx-auto px-6 w-full grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+        <div className="relative max-w-7xl mx-auto px-6 w-full grid grid-cols-1 md:grid-cols-2 gap-0 items-center">
 
           <div className="text-center md:text-left text-white md:text-gray-900">
             <h1 className="text-3xl sm:text-4xl md:text-4xl lg:text-5xl font-bold leading-tight">
@@ -39,13 +39,13 @@ const Hero = ({ variant = "home", title, description }) => {
               className="rounded-lg shadow-lg w-96 lg:w-[30rem] h-96 lg:h-[34rem] object-cover transition-transform duration-300 hover:scale-105"
             />
 
-            <div className="absolute bottom-10 -left-5 w-8 h-8 border-2 border-orange-400 rounded-full" />
+            {/* <div className="absolute bottom-10 -left-5 w-8 h-8 border-2 border-orange-400 rounded-full" /> */}
 
-            <div className="absolute top-16 -right-5 w-0 h-0 
+            {/* <div className="absolute top-16 -right-5 w-0 h-0 
               border-l-14 border-l-transparent
               border-b-24 border-b-green-500
               border-r-14 border-r-transparent"
-            />
+            /> */}
           </div>
         </div>
       </section>
@@ -63,6 +63,7 @@ const Hero = ({ variant = "home", title, description }) => {
         {description}
       </p>
 
+      {/*
       <div
         className="absolute top-14 sm:top-20 left-[12%] sm:left-[35%]
         w-0 h-0
@@ -110,6 +111,7 @@ const Hero = ({ variant = "home", title, description }) => {
         className="hidden sm:block absolute top-40 right-[15%]
         w-4 h-4 border-2 border-white rotate-45"
       />
+      */}
     </section>
   );
 };

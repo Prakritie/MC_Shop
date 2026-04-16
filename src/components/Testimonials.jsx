@@ -4,6 +4,7 @@ const Testimonials = () => {
   return (
     <section className="relative bg-white min-h-[80vh] py-16 sm:py-20 md:py-24 px-6 md:px-16 overflow-hidden">
 
+      {/*
       <div className="absolute top-2 left-2 sm:top-0 sm:left-0 w-3 sm:w-6 h-3 sm:h-6 border-2 border-green-500 rounded-full opacity-60 sm:opacity-100"></div>
 
       <div className="absolute bottom-2 right-2 sm:bottom-0 sm:right-0 w-3 sm:w-6 h-3 sm:h-6 border-2 border-green-500 rotate-45 opacity-60 sm:opacity-100"></div>
@@ -11,6 +12,7 @@ const Testimonials = () => {
       <div className="absolute top-6 sm:top-10 right-10 sm:right-20 w-3 sm:w-6 h-3 sm:h-6 border-2 border-orange-500 rotate-45 opacity-50 sm:opacity-100"></div>
 
       <div className="absolute bottom-10 sm:bottom-20 left-10 sm:left-20 w-3 sm:w-6 h-3 sm:h-6 border-2 border-purple-500 rotate-45 opacity-50 sm:opacity-100"></div>
+      */}
 
       <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 items-center">
 

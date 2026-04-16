@@ -210,10 +210,12 @@ const ContactUsPage = () => {
 
           <div className="bg-gray-100 rounded-lg p-6 lg:p-8 relative flex flex-col justify-center items-center text-center overflow-hidden">
 
+            {/*
             <span className="absolute top-0 left-0 w-6 h-6 border-2 border-yellow-400 rotate-45 opacity-50"></span>
             <span className="absolute top-1/4 right-4 w-4 h-4 border-2 border-pink-400 rounded-full opacity-50"></span>
             <span className="absolute bottom-4 left-4 w-5 h-5 border-2 border-orange-400 rotate-45 opacity-50"></span>
             <span className="absolute bottom-8 right-8 w-3 h-3 border-2 border-indigo-400 rounded-full opacity-50"></span>
+            */}
 
             <h2 className="text-3xl font-semibold mb-3">Need More Help?</h2>
 

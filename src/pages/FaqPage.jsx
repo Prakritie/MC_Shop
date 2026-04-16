@@ -34,24 +34,28 @@ const FaqPage = () => {
       />
 
       <section className="max-w-6xl mx-auto px-4 md:px-6 py-14 md:py-20">
-        <h2 className="text-center text-2xl md:text-3xl font-semibold mb-12 md:mb-16">
-          Frequently Asked Question
+        {/* Small label like Gallery */}
+        <p className="text-center text-sm text-gray-600 mb-2">Faqs</p>
+
+        {/* Main header */}
+        <h2 className="text-center text-2xl sm:text-3xl md:text-4xl font-bold mb-12 md:mb-16">
+          Frequently Asked Questions
         </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-x-24 gap-y-6 md:gap-y-10">
 
+          {/* Left Column */}
           <div className="space-y-4 md:space-y-8">
             {faqs.slice(0, 4).map((item, index) => (
               <div
                 key={item._id || index}
-                className="bg-white md:bg-transparent rounded-lg md:rounded-none shadow-sm md:shadow-none p-4 md:p-0"
+                className="bg-white rounded-lg shadow-md p-5 hover:shadow-lg transition"
               >
                 <button
                   onClick={() => toggle(index)}
                   className="flex justify-between items-center w-full text-left text-base md:text-lg font-medium gap-4"
                 >
                   <span>{item.question}</span>
-
                   {openIndex === index ? (
                     <FiChevronUp className="text-xl shrink-0" />
                   ) : (
@@ -60,7 +64,7 @@ const FaqPage = () => {
                 </button>
 
                 {openIndex === index && (
-                  <p className="mt-3 md:mt-4 text-sm text-gray-600 leading-relaxed md:max-w-md">
+                  <p className="mt-3 text-sm text-gray-600 leading-relaxed text-justify">
                     {item.answer}
                   </p>
                 )}
@@ -68,21 +72,20 @@ const FaqPage = () => {
             ))}
           </div>
 
+          {/* Right Column */}
           <div className="space-y-4 md:space-y-8">
             {faqs.slice(4, 8).map((item, index) => {
               const actualIndex = index + 4;
-
               return (
                 <div
                   key={item._id || actualIndex}
-                  className="bg-white md:bg-transparent rounded-lg md:rounded-none shadow-sm md:shadow-none p-4 md:p-0"
+                  className="bg-white rounded-lg shadow-md p-5 hover:shadow-lg transition"
                 >
                   <button
                     onClick={() => toggle(actualIndex)}
                     className="flex justify-between items-center w-full text-left text-base md:text-lg font-medium gap-4"
                   >
                     <span>{item.question}</span>
-
                     {openIndex === actualIndex ? (
                       <FiChevronUp className="text-xl shrink-0" />
                     ) : (
@@ -91,7 +94,7 @@ const FaqPage = () => {
                   </button>
 
                   {openIndex === actualIndex && (
-                    <p className="mt-3 md:mt-4 text-sm text-gray-600 leading-relaxed md:max-w-md">
+                    <p className="mt-3 text-sm text-gray-600 leading-relaxed text-justify">
                       {item.answer}
                     </p>
                   )}
